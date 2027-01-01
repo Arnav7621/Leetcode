@@ -163,6 +163,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Arnav7621/Leetcode/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/Arnav7621/Leetcode/tree/master/0367-valid-perfect-square) |
 | [1201-ugly-number-iii](https://github.com/Arnav7621/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Arnav7621/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -619,4 +620,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Arnav7621/Leetcode/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Arnav7621/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
